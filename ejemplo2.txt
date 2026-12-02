@@ -1,3 +1,4 @@
 Corte 47 Parquesoft TI
 Ejemplo de uso de GIT
 Parquesoft TI te educa para tu futuro
+Hola alumnos de PTI
