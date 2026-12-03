@@ -9,3 +9,4 @@ el uso de GIT y de repositorios remotos
 - Santiago M
 - Santiago R
 - Yefersson
+ejercicio en clase 
